@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giselle Evita Koch | AI Security Services</title>
+    <meta
+      name="description"
+      content="Independent AI/LLM agent security audits and EU AI Act gap assessments — from the engineer behind agent-security-gate."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Giselle Evita Koch" />
+    <meta property="og:title" content="Giselle Evita Koch | AI Security Services" />
+    <meta
+      property="og:description"
+      content="AI/LLM agent security audits and EU AI Act gap assessments. Fixed-scope, written findings, free pilot engagements available now."
+    />
+    <link rel="canonical" href="https://giselleevita.github.io/portfolio/services.html" />
+    <meta property="og:url" content="https://giselleevita.github.io/portfolio/services.html" />
+    <meta property="og:image" content="https://giselleevita.github.io/portfolio/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Giselle Evita Koch — AI security services" />
+    <meta name="twitter:image" content="https://giselleevita.github.io/portfolio/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Giselle Evita Koch | AI Security Services" />
+    <meta name="twitter:description" content="Independent AI/LLM agent security audits and EU AI Act gap assessments." />
+    <meta name="author" content="Giselle Evita Koch" />
+    <meta name="theme-color" content="#0f172a" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "AI/LLM Agent Security Audit",
+        "provider": {
+          "@type": "Person",
+          "name": "Giselle Evita Koch",
+          "url": "https://giselleevita.github.io/portfolio/",
+          "sameAs": ["https://github.com/giselleevita"]
+        },
+        "areaServed": "Remote / Copenhagen",
+        "description": "AI/LLM agent security audits and EU AI Act gap assessments."
+      }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="og-image.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar container">
+      <a class="brand" href="index.html#top">Giselle Evita Koch</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html#projects">Project</a>
+        <a href="index.html#evidence">Evidence</a>
+        <a href="index.html#writing">Writing</a>
+        <a href="services.html">Services</a>
+        <a href="services.html#contact">Contact</a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark and light mode">
+          <span class="toggle-label">Light</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container reveal">
+        <p class="eyebrow">AI Security Services</p>
+        <h1>I audit what your AI agents are actually allowed to do</h1>
+        <p class="headline">
+          Prompt filtering changes how often a model is fooled; it does not change what happens
+          when it is. I review the tool-call boundary itself — the last control before an agent's
+          action becomes a side effect — and tell you honestly what I find.
+        </p>
+        <p class="subline">Built on the same work behind agent-security-gate, benchmarked externally on AgentDojo.</p>
+        <div class="hero-actions">
+          <a href="mailto:giselle.evita@gmail.com">Get in touch</a>
+          <a href="index.html#projects" target="_self">See the underlying work</a>
+          <a href="https://datatracker.ietf.org/doc/draft-niyikiza-oauth-attenuating-agent-tokens/" target="_blank" rel="noopener noreferrer">Current: IETF agent-authorization review</a>
+        </div>
+      </section>
+
+      <section class="projects container reveal" id="services">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>Fixed scope, written findings, no retainer required to start.</p>
+        </div>
+        <div class="card-grid projects-grid">
+          <article class="card project-card project-card--featured">
+            <p class="layer-tag">Audit</p>
+            <div class="project-body">
+              <h3>AI / LLM Agent Security Audit</h3>
+              <p>
+                Tool-call authorization review and prompt-injection testing against your agent's
+                real tool surface. One agent or product surface, a defined set of tools, 3–5
+                business day turnaround. Delivered as a written findings report with reproduction
+                steps, not a generic checklist.
+              </p>
+            </div>
+          </article>
+          <article class="card project-card project-card--featured">
+            <p class="layer-tag">Assess</p>
+            <div class="project-body">
+              <h3>EU AI Act Gap Assessment</h3>
+              <p>
+                Where a specific AI feature sits against the Act's obligations, and what to
+                actually do about it. Mapped to what's shipped, with a concrete remediation
+                roadmap, not a compliance template.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pipeline container reveal" id="evidence-2">
+        <div class="section-head">
+          <h2>The evidence behind it</h2>
+          <p>Public repositories, not claims. Each one is reviewable before you hire.</p>
+        </div>
+        <ol class="pipeline-list">
+          <li><span class="pipeline-label">agent-security-gate</span> BSc thesis, TU Darmstadt — policy enforcement at the tool-call boundary, benchmarked externally on AgentDojo's Banking suite</li>
+          <li><span class="pipeline-label">vendor-red-team-passport</span> LLM red-teaming mapped to the OWASP GenAI Top 10, with sanitized evidence and signed release provenance</li>
+          <li><span class="pipeline-label">evidentia</span> Turns IT and security activity into audit-ready evidence — the compliance-evidence reference implementation behind the EU AI Act offer</li>
+          <li><span class="pipeline-label">Current</span> Reviewing the delegation and attenuation invariants of an IETF Internet-Draft on agent authorization, in collaboration with the Tenuo project</li>
+        </ol>
+        <p class="subline">
+          <a href="index.html#projects">Full project writeups and benchmark numbers →</a>
+        </p>
+      </section>
+
+      <section class="private-work container reveal" id="engagement">
+        <div class="section-head">
+          <h2>Engagement</h2>
+          <p>Currently taking a small number of pilot engagements.</p>
+        </div>
+        <div class="card-grid services-grid">
+          <article class="card service-card">
+            <h3>Pilot pricing</h3>
+            <p>The first engagement is free, in exchange for a public case study or testimonial. Pricing afterward is fixed-scope, quoted directly once we've scoped the work together.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Scope</h3>
+            <p>One agent or AI feature at a time, with a defined set of tools or claims. Clear boundaries, no open-ended engagements.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Turnaround</h3>
+            <p>3–5 business days from kickoff to written report for a single-surface audit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta container reveal" id="contact">
+        <h2>Get in touch</h2>
+        <p>If a free pilot audit or an EU AI Act gap assessment would be useful for something you're building, I'd like to hear about it.</p>
+        <a class="cta-button" href="mailto:giselle.evita@gmail.com">giselle.evita@gmail.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>
+        <a href="index.html#top">Portfolio</a>
+        ·
+        <a href="https://github.com/giselleevita" target="_blank" rel="noopener noreferrer">GitHub</a>
+        ·
+        <a href="mailto:giselle.evita@gmail.com">Contact</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
