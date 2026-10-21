@@ -22,17 +22,14 @@ policy authorization immediately before an agent tool call.
 - [Independent reproduction request](https://github.com/giselleevita/agent-security-gate/issues/65) — no independent validation is claimed yet
 - [Upstream proposal — AgentDojo issue #184](https://github.com/ethz-spylab/agentdojo/issues/184) (open)
 
-Three 90-second proof paths complement that central artifact:
-[ToolShield](https://giselleevita.github.io/ToolShield/) evaluates prompt-injection
-detectors under distribution shift, the
+Two 90-second proof paths complement that central artifact: the
 [DK Security Pack](https://github.com/giselleevita/dk-procurement-security-pack-generator)
 demonstrates independently verifiable evidence, and
 [Abrahamic](https://abrahamic.vercel.app) demonstrates licensed-content boundaries,
 role-aware publishing, and transactional audit history in a full-stack application.
 
 The current `main` branches also publish inspectable operational-hardening
-evidence: [ToolShield API failure handling](https://github.com/giselleevita/ToolShield/blob/main/tests/test_demo.py),
-[Evidentia webhook retry and lease policy](https://github.com/giselleevita/evidentia/blob/main/backend/integration-service/src/test/kotlin/com/evidentia/integration/application/WebhookDispatchPolicyTest.kt),
+evidence: [Evidentia webhook retry and lease policy](https://github.com/giselleevita/evidentia/blob/main/backend/integration-service/src/test/kotlin/com/evidentia/integration/application/WebhookDispatchPolicyTest.kt),
 and [DK Security Pack key-safety tests](https://github.com/giselleevita/dk-procurement-security-pack-generator/blob/main/backend/tests/test_pack_signing_safety.py).
 These remain reference implementations, not production-readiness or certification claims.
 
