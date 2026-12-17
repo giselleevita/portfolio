@@ -50,3 +50,9 @@ alongside historical release evidence. AgentDojo utility credits do not establis
 ASG was designed and developed primarily by Giselle Evita Koch. Codex and Claude assisted with specific implementation,
 testing, evaluation and documentation tasks; see [ASG authorship](https://github.com/giselleevita/agent-security-gate/blob/main/AUTHORS.md).
 The portfolio evidence and disclosure updates were prepared with Codex assistance.
+
+## Research background
+
+Giselle Evita Koch's bachelor's thesis was [ToolShield](https://github.com/giselleevita/ToolShield).
+ASG was developed afterward as a separate project. The portfolio now distinguishes
+the thesis research on detection from ASG's policy-enforcement work.
