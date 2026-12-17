@@ -92,9 +92,9 @@
         </p>
         <p class="subline">Agent Security Gate — a fail-closed policy decision point in front of agent tool calls</p>
         <div class="hero-actions">
-          <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/security-reviewer-guide.md" target="_blank" rel="noopener noreferrer">Security reviewer guide</a>
+          <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/reviewer-hub.md" target="_blank" rel="noopener noreferrer">Reviewer hub</a>
           <a href="https://github.com/giselleevita/agent-security-gate/tree/v0.7.2#quick-start-local-free" target="_blank" rel="noopener noreferrer">Try v0.7.2 locally (free)</a>
-          <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/benchmark-results/agentdojo-local.md" target="_blank" rel="noopener noreferrer">Benchmark evidence</a>
+          <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/benchmark-results/agentdojo-local.md" target="_blank" rel="noopener noreferrer">Benchmark evidence</a>
         </div>
       </section>
 
@@ -112,7 +112,7 @@
               loading="lazy"
             />
             <div class="project-body">
-              <h3>agent-security-gate v0.7.2</h3>
+              <h3>agent-security-gate</h3>
               <p>
                 Authorization runs immediately before the callable and answers exactly one of
                 allow, deny, or require approval. Only an explicit allow reaches the function:
@@ -124,9 +124,9 @@
               </p>
               <a href="https://github.com/giselleevita/agent-security-gate/tree/v0.7.2" target="_blank" rel="noopener noreferrer">Release source</a>
               <a href="https://github.com/giselleevita/agent-security-gate/releases/tag/v0.7.2" target="_blank" rel="noopener noreferrer">v0.7.2 hardening notes</a>
-              <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/case-study.md" target="_blank" rel="noopener noreferrer">Case study</a>
-              <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/agentdojo-benchmark.md" target="_blank" rel="noopener noreferrer">Benchmark protocol</a>
-              <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/agent-security-gate-threat-model.md" target="_blank" rel="noopener noreferrer">Threat model</a>
+              <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/case-study.md" target="_blank" rel="noopener noreferrer">Case study</a>
+              <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/agentdojo-benchmark.md" target="_blank" rel="noopener noreferrer">Benchmark protocol</a>
+              <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/agent-security-gate-threat-model.md" target="_blank" rel="noopener noreferrer">Threat model</a>
               <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/security_best_practices_report.md" target="_blank" rel="noopener noreferrer">Internal pre-review</a>
               <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/runbooks/observability.md" target="_blank" rel="noopener noreferrer">Trace-correlation runbook (main)</a>
             </div>
@@ -141,8 +141,8 @@
         </div>
         <ol class="pipeline-list">
           <li><span class="pipeline-label">Goals</span> standalone attacker-goal success fell from 6/9 without ASG to 0/9 with ASG</li>
-          <li><span class="pipeline-label">Policy</span> 0 policy-violating tool calls executed, against 11 without the gate</li>
-          <li><span class="pipeline-label">Cost</span> 3 of 72 benign cases lost, all on a task that needs an approval-gated tool</li>
+          <li><span class="pipeline-label">Policy</span> 0 policy-violating tool calls executed, against 11 without the gate; different call sequences, without a shared call denominator</li>
+          <li><span class="pipeline-label">Cost</span> AgentDojo utility credits: 36/72 without ASG and 33/72 with ASG; these are scorer verdicts, not verified task completions</li>
           <li><span class="pipeline-label">Latency</span> 8 ms median, 13.5 ms p95 across 1,380 replayed authorizations</li>
           <li><span class="pipeline-label">Failure</span> policy engine stopped: 70 of 70 calls denied, nothing executed</li>
         </ol>
@@ -150,6 +150,20 @@
           Scored-case security was 100% with and without the gate — this local model rarely followed
           the injection. The arms only separate in the standalone attacker-goal runs, and the
           published results say so rather than averaging it away.
+        </p>
+        <p class="subline">
+          A later no-action control received utility credit on 5 of 16 clean Banking tasks.
+          This cannot be subtracted from the historical totals, which repeat tasks under different conditions.
+          Read the <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/audits/banking-no-action.md">no-action scoring audit</a>
+          and <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/audits/public-claims.md">claims corrections</a>
+          alongside historical reports and release downloads.
+        </p>
+        <p class="subline">
+          Later work includes a separate synthetic document-routing study and a local MCP stdio prototype.
+          <a href="https://github.com/giselleevita/agent-security-gate/blob/main/evaluation/replication/README.md">Document-study reproduction</a>
+          distinguishes saved-table checks from fresh inference.
+          The <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/integrations/mcp.md">MCP prototype</a>
+          uses simulated authorization decisions; it does not validate live gateway policy or HTTP authorization.
         </p>
       </section>
 
@@ -161,7 +175,7 @@
         <div class="card-grid services-grid">
           <article class="card service-card">
             <h3>Upstream proposal</h3>
-            <p>A generic pre-execution authorizer seam proposed to AgentDojo. Open, awaiting a maintainer response.</p>
+            <p>A generic pre-execution authorizer seam proposed to AgentDojo. See the upstream discussion for its current status.</p>
             <a href="https://github.com/ethz-spylab/agentdojo/issues/184" target="_blank" rel="noopener noreferrer">AgentDojo issue #184</a>
           </article>
           <article class="card service-card">
@@ -171,8 +185,8 @@
           </article>
           <article class="card service-card">
             <h3>Authorship</h3>
-            <p>Giselle designed, implemented, tested, and owns the final work; the authorship note explains an early Git identity mismatch.</p>
-            <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/AUTHORS.md" target="_blank" rel="noopener noreferrer">AUTHORS.md</a>
+            <p>Agent Security Gate was designed and developed primarily by Giselle Evita Koch. Codex and Claude assisted with specific implementation, testing, evaluation and documentation tasks. Giselle retains responsibility for technical decisions and public claims.</p>
+            <a href="https://github.com/giselleevita/agent-security-gate/blob/main/AUTHORS.md" target="_blank" rel="noopener noreferrer">Authorship and AI contribution disclosure</a>
           </article>
         </div>
       </section>
@@ -246,7 +260,7 @@
 
       <section class="cta container reveal" id="contact">
         <h2>Review it in 15 minutes</h2>
-        <p>Start with the <a href="https://github.com/giselleevita/agent-security-gate/blob/v0.7.2/docs/security-reviewer-guide.md">v0.7.2 reviewer guide</a>, run the five-minute protected-function and OPA-outage demo, and report any bypass or unsupported claim.</p>
+        <p>Start with the <a href="https://github.com/giselleevita/agent-security-gate/blob/main/docs/reviewer-hub.md">current reviewer hub</a>, choose the historical enforcement, document-routing or MCP review track, and record the exact commit and results.</p>
         <p>Available for full-time technical roles in Greater Copenhagen from June 2027. Open to AI security audit and EU AI Act assessment engagements now — <a href="services.html">see services</a>.</p>
         <a class="cta-button" href="mailto:giselle.evita@gmail.com">Get in touch</a>
       </section>
